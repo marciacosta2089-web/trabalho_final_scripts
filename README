@@ -1,0 +1,7 @@
+echo "# trabalho_final_scripts" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/marciacosta2089-web/trabalho_final_scripts.git
+git push -u origin main
